@@ -4,11 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    {%- if page.seo_title -%}
-      <title>{{ page.seo_title }}</title>
-    {%- else -%}
-      <title>{{ site.title }}</title>
-    {%- endif -%}
+    <title>{{ site.title }}</title>
 
     {%- seo title=false -%}
 

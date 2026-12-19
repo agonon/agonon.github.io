@@ -1,5 +1,5 @@
 title: "Antoine Gonon"
-description: "Mathematics of deep learning"
+description: ""
 url: "https://agonon.github.io"
 baseurl: ""
 
@@ -18,7 +18,7 @@ plugins:
 nav:
   - name: "Papers"
     url: "/papers/"
-  - name: "Research interests"
+  - name: "Research notes"
     url: "/interests/"
 
 # Social (fill what you use)

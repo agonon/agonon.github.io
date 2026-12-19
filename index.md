@@ -1,14 +1,12 @@
 ---
 layout: home
 title: "Bonjour — I'm Antoine"
-seo_title: "Antoine Gonon, mathematics of deep learning"
 ---
 
 <div class="hero-grid intro">
   <img class="avatar" src="/assets/img/me.jpg" alt="Antoine Gonon" width="144" height="144" loading="lazy" decoding="async">
 
   <div>
-    <p>I'm broadly interested in mathematical and algorithmic questions in deep learning, especially in the structure and behavior of trained models.</p>
     <ul class="roles">
       <li>
         <div class="role">
@@ -45,8 +43,7 @@ seo_title: "Antoine Gonon, mathematics of deep learning"
       </li>
     </ul>
     <div class="cta-row">
-      <a class="btn" href="/interests/" id="btn-interests">What I work on</a>
-      <a class="btn ghost" href="/papers/" id="btn-papers" style="margin-left:8px;">Latest work</a>
+      <a class="btn" href="/papers/" id="btn-papers">Latest work</a>
       <a class="btn subtle" href="https://dimension-one.github.io/" target="_blank" rel="noopener" style="margin-left:8px;">
         dimension one
       </a>    
@@ -55,10 +52,6 @@ seo_title: "Antoine Gonon, mathematics of deep learning"
 </div>
 <div id="dynamic-sections" class="dynamic-sections" aria-live="polite"></div>
 
-<div id="tpl-interests" hidden>
-  {% include btn-interests.html compact=true %}
-</div>
-
 <div id="tpl-papers" hidden>
   {% include btn-papers.html %}
 </div>
@@ -66,29 +59,13 @@ seo_title: "Antoine Gonon, mathematics of deep learning"
 <script>
 (function() {
   var root = document.getElementById('dynamic-sections');
-  var btnInterests = document.getElementById('btn-interests');
-  var btnPapers = document.getElementById('btn-papers');
-
-  function showTemplate(tplId) {
-    var tpl = document.getElementById(tplId);
-    if (!tpl) return;
-    root.innerHTML = tpl.innerHTML; // replace content each time
+  document.getElementById('btn-papers').addEventListener('click', function(e) {
+    e.preventDefault();
+    root.innerHTML = document.getElementById('tpl-papers').innerHTML;
     if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
       window.MathJax.typesetPromise([root]);
     }
-    // optional: scroll into view if the hero is tall
     root.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-
-  btnInterests.addEventListener('click', function(e) {
-    // with JS: prevent navigation and swap content
-    e.preventDefault();
-    showTemplate('tpl-interests');
-  });
-
-  btnPapers.addEventListener('click', function(e) {
-    e.preventDefault();
-    showTemplate('tpl-papers');
   });
 })();
 </script>

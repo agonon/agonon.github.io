@@ -1,6 +1,7 @@
 ---
 layout: page
-title: Research interests
+title: Research notes
+hide_heading: true
 permalink: /interests/
 ---
 

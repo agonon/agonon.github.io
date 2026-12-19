@@ -44,6 +44,11 @@ a { color: $fg; text-decoration: none; }
   .nav a.active, .nav a:hover { background: white; box-shadow: var(--shadow); text-decoration: none; }
 }
 
+@media (max-width: 460px) {
+  .site-header .wrap { flex-wrap: wrap; gap: 8px; }
+  .site-header .nav a { display: inline-block; margin-left: 0; }
+}
+
 .site-main { padding: 36px 0 64px; }
 .site-footer { border-top: 1px solid $line; background: white;}
 .site-footer .wrap { padding: 24px 20px; color: $muted; }
@@ -146,12 +151,17 @@ a:hover { text-decoration: none; }
   display: grid;
   grid-template-columns: 144px 1fr;
   gap: 18px;
-  align-items: start;
+  align-items: center;
 }
 
-/* Add breathing room between homepage block and footer */
-.hero-grid.intro {
-  margin-bottom: 2rem; /* tweak 4–8rem as you like */
+@media (max-width: 480px) {
+  .hero-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .hero-grid .roles .role { flex-direction: column; gap: 0; }
+  .hero-grid .roles li { margin-bottom: 12px; }
+  .hero-grid .cta-row { display: flex; flex-wrap: wrap; row-gap: 8px; }
 }
 
 
@@ -192,10 +202,17 @@ a:hover { text-decoration: none; }
 
 .intro a:hover { color: $accent; }
 
-/* Roles list sits snugly under the intro line */
-.roles { list-style: none; padding: 0; margin: 8px 0 14px; }
 .roles li { margin: 4px 0; }
 
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 
 /* Accessibility: focus styles for keyboard users */
 a:focus-visible, button:focus-visible { outline: 2px solid rgba(0,0,0,.25); outline-offset: 2px; }

@@ -1,8 +1,4 @@
-A first line of my work studies structures that training selects, beyond just fitting the data. Recent examples include diffusion language models learning [support before frequencies](#diffusion-language-models), and [match-and-copy](#match-and-copy) mechanisms learned by Transformers.
-
-Another line of my work studies structure in the parameterization and implementation of neural networks. This includes complexity measures, perturbation bounds, and pruning rules that respect [rescaling symmetries](#symmetries-in-neural-networks), as well as [GPU implementations](#structured-matrices-on-gpu) of matrix multiplication with structured sparse layers.
-
-Below are short informal notes on a few projects.
+Short informal notes on some past research projects.
 
 <div class="roles cta-row" style="margin: 8px 0 16px;">
   <a class="btn ghost" id="expand-all" href="#">Expand all</a>
